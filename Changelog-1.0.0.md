@@ -1,0 +1,3 @@
+- Dimensions can be locked and granted
+- You can change to a dimension, if the dimension access is granted.
+- You can't change to a dimension, if the dimension access is locked.
