@@ -4,9 +4,9 @@ This is a Minecraft Forge mod.
 It can be found on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/dimension-access-manager).
 
 ## Versions
-* [[1.x.x]]
-* [[2.x.x]] (Current)
-* [[3.x.x]] (Future)
+* [[1.X.X]]
+* [[2.X.X]] (Current)
+* [[3.X.X]] (Future)
 
 ## Support
 Support Level             | Minecraft Versions
