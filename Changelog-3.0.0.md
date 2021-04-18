@@ -1,0 +1,6 @@
+- IMPORTANT: Changed COMMON config to SERVER config, the name changed from "dimension_access_manager.toml" to "dimension_access_manager-server.toml". The config can now can be found in the "serverconfig" directory in the "world" directory
+- IMPORTANT: The access are now saved in capabilities and not in the config any more. The access permissions has to be set again.
+- Updated mod metadata
+- Commands changed
+- Per dimension there is now a whitelist and a blacklist capability. The whitelist is used, if the dimension access is locked and the blacklist is used, if the dimension access is granted.
+- In the config can now only be defined, whether dimensions are granted or locked by default.
