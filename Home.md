@@ -5,19 +5,19 @@ It can be found on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/dim
 
 ## Versions
 * [[1.X.X]]
-* [[2.X.X]] (Current)
-* [[3.X.X]] (Future)
+* [[2.X.X]]
+* [[3.X.X]] (Current)
 
 ## Support
 Support                   | Supported Minecraft Versions
 ------------------------- | ----------------------------
-New Development and Fixes | All Versions
-Bug Fixes                 | 
-Critical Bug Fixes        | 
+New Development and Fixes | 1.16.5
+Bug Fixes                 | 1.15.2
+Critical Bug Fixes        | 1.14.4, 1.16.1-1.16.4
 End of Support            | 
 
 ## Changelogs
 * [[1.0.0|Changelog 1.0.0]]
 * [[1.0.1|Changelog 1.0.1]]
 * [[2.0.0|Changelog 2.0.0]]
-* [[3.0.0|Changelog 3.0.0]] (Not Released)
+* [[3.0.0|Changelog 3.0.0]]
