@@ -1,0 +1,1 @@
+- Fixed permissions for dimension and dimensions commands
