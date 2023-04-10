@@ -13,5 +13,6 @@
 * [[3.0.1|Changelog 3.0.1]]
 * [[3.0.2|Changelog 3.0.2]]
 * [[3.0.3|Changelog 3.0.3]]
+* [[3.0.4|Changelog 3.0.4]]
 
 [Download](https://www.curseforge.com/minecraft/mc-mods/dimension-access-manager/files)
