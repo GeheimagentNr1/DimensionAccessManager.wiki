@@ -1,7 +1,7 @@
 Welcome to the Dimension Access Manager wiki!  
 
 This is a Minecraft Forge mod.  
-It can be found on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/dimension-access-manager).
+It can be found on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/dimension-access-manager) and [Modrinth](https://modrinth.com/mod/dimension-access-manager).  
 
 ## Versions
 * [[1.X.X]]
