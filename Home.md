@@ -7,7 +7,8 @@ It can be found on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/dim
 * [[1.X.X]]
 * [[2.X.X]]
 * [[3.0.X]]
-* [[3.1.X]] (Current)
+* [[3.1.X]]
+* [[4.X.X]] (Current)
 
 ## Support
 ![Supported Versions Image](https://github.com/GeheimagentNr1/Online_Mod_Data/blob/master/Supported_Versions.png)  
@@ -24,3 +25,4 @@ You can find a text version [here](https://github.com/GeheimagentNr1/Online_Mod_
 * [[3.0.3|Changelog 3.0.3]]
 * [[3.0.4|Changelog 3.0.4]]
 * [[3.1.0|Changelog 3.1.0]]
+* [[4.0.0|Changelog 4.0.0]]
