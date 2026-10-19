@@ -7,3 +7,5 @@
 - Fix the default dimension access type set with /dimensions not being saved to the config file (it was lost on server restart)
 - Existing dimension access settings, whitelists and blacklists are migrated to the new save format (Minecraft 1.21.6 - 1.21.11 only)
 - Dimension access settings, whitelists and blacklists of worlds from older Minecraft versions are migrated to the new save file (Minecraft 26.1 - 26.3 only)
+- Support for NeoForge 26.3.0.37 and newer: the server config is registered with the new config type (the jar for Minecraft 26.1 - 26.2 crashes there)
+- An existing world config in `<world>/serverconfig` is copied once to `<world>/syncedconfig`, because NeoForge 26.3 only reads world configs from there (dedicated servers; in singleplayer move the file by hand)
